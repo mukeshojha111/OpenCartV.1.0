@@ -16,3 +16,14 @@
 09:08:29.450 [main] INFO  openCartTestCases.TC_006_Add_Address_Test - ** TC_006_Add_Address_Test Finished **
 09:08:31.844 [main] INFO  openCartTestCases.TC_008_Delete_Address_Test - ** TC_008_Delete_Address_Test Started **
 09:08:49.602 [main] INFO  openCartTestCases.TC_008_Delete_Address_Test - ** TC_008_Delete_Address_Test Finished **
+12:37:17.125 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\ECLIPSE\Projects\OpenCartV.1.0\Master.xml"
+12:37:17.141 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Automation\ECLIPSE\Projects\OpenCartV.1.0\Master.xml] otherwise TestNG may fail or not work as expected.
+12:41:43.386 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Automation\ECLIPSE\Projects\OpenCartV.1.0\Master.xml"
+12:41:43.396 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Automation\ECLIPSE\Projects\OpenCartV.1.0\Master.xml] otherwise TestNG may fail or not work as expected.
+12:41:43.511 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\ECLIPSE\Projects\OpenCartV.1.0\Master.xml
+
+12:41:49.974 [main] INFO  openCartTestCases.TC_006_Add_Address_Test - ** TC_006_Add_Address_Test Started **
+12:41:54.751 [main] INFO  openCartTestCases.TC_006_Add_Address_Test - ** TC_006_Add_Address_Test Finished **
+12:41:57.443 [main] INFO  openCartTestCases.TC_008_Delete_Address_Test - ** TC_008_Delete_Address_Test Started **
+12:42:14.009 [main] INFO  openCartTestCases.TC_008_Delete_Address_Test - ** TC_008_Delete_Address_Test Finished **
