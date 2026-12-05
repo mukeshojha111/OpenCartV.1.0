@@ -8,13 +8,13 @@
     <parameter name="browser" value="Chrome"/>
     <parameter name="Operating System" value="Windows"/>
     <classes>
-      <class name="openCartTestCases.TC_008_Delete_Address_Test">
+      <class name="openCartTestCases.TC_003_LoginDataDrivenTest">
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="Edit_Address"/>
+          <include name="verify_Login_TDD" invocation-numbers="1"/>
         </methods>
-      </class> <!-- openCartTestCases.TC_008_Delete_Address_Test -->
+      </class> <!-- openCartTestCases.TC_003_LoginDataDrivenTest -->
     </classes>
   </test> <!-- Open Cart E2E(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->
